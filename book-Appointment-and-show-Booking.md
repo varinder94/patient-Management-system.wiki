@@ -1,0 +1,5 @@
+![Booking](https://github.com/varinder94/patient-Management-system/blob/main/BookingController.PNG)
+![submitted Booking Detail](https://github.com/varinder94/patient-Management-system/blob/main/SubmiitedBookingDetail.PNG)
+![Booking List](https://github.com/varinder94/patient-Management-system/blob/main/BookingList.PNG)
+![Upload Additional Documents](https://github.com/varinder94/patient-Management-system/blob/main/upload%20Additional%20Documents.PNG)
+![Upload Confirmation](https://github.com/varinder94/patient-Management-system/blob/main/Upload%20Confirmation.PNG)
