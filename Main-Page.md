@@ -1,0 +1,1 @@
+![Main Page](https://github.com/varinder94/patient-Management-system/blob/main/MainPage.PNG)
