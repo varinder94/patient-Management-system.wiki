@@ -1,1 +1,1 @@
-[indexPage](https://user-images.githubusercontent.com/60019986/114133863-928db980-98bb-11eb-9057-4ada8d8c0a9d.jpg)
+[index Page](https://github.com/varinder94/patient-Management-system/blob/main/IndexPage.PNG)
